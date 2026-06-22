@@ -1,0 +1,30 @@
+{
+  "model": "HistGradientBoostingClassifier (xgboost not installed)",
+  "features": [
+    "amount",
+    "log_amount",
+    "amount_zscore",
+    "txn_count_1h",
+    "txn_count_24h",
+    "amount_sum_24h",
+    "time_since_last",
+    "is_new_device",
+    "is_new_geo",
+    "is_new_merchant",
+    "hour",
+    "is_night"
+  ],
+  "n_transactions": 60603,
+  "test_fraud_rate": 0.00701,
+  "auc_roc": 0.9964,
+  "pr_auc": 0.9046,
+  "recall_at_0.5pct_fpr": 0.9412,
+  "latency": {
+    "events": 2000,
+    "p50_ms": 0.468,
+    "p95_ms": 0.528,
+    "p99_ms": 0.615
+  },
+  "data": "synthetic (see src/generate_transactions.py, seed=42)",
+  "python": "3.12.3"
+}

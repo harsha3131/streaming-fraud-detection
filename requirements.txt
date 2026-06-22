@@ -1,0 +1,12 @@
+numpy>=1.26
+pandas>=2.0
+scikit-learn>=1.4
+matplotlib>=3.8
+xgboost>=2.0
+kafka-python>=2.0
+joblib>=1.3
+pytest>=8.0
+
+# optional
+evidently==0.4.40        # drift reports (src/drift_report.py)
+# pyspark>=3.5           # cluster-scale scoring (spark/streaming_job.py)

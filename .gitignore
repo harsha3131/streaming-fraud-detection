@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+.env
+.venv/
+venv/
+*.egg-info/
+.ipynb_checkpoints/
+.rag_index/
+mlruns/
+models/
+*.log
+.DS_Store
+
+# regenerable synthetic data (python -m src.generate_transactions)
+data/*.csv
+artifacts/*.pkl
